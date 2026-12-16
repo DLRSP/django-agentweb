@@ -4,6 +4,12 @@ Changelog
 
 .. towncrier release notes start
 
+agentweb 0.1.3 (2026-12-16)
+===========================
+
+No significant changes.
+
+
 agentweb 0.1.2 (2026-12-03)
 ===========================
 
