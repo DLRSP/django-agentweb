@@ -8,9 +8,9 @@ asgiref==3.14.0 \
     --hash=sha256:3304fce373d20fcfe5aa986f489e93981e8ef83a002c6fa2525d7a549048f928 \
     --hash=sha256:45b323f140cf35211151344b25541a7221a54ac103353dff0eb9ef3a70817bf9
     # via django
-django==4.2.30 \
-    --hash=sha256:4d07aaf1c62f9984842b67c2874ebbf7056a17be253860299b93ae1881faad65 \
-    --hash=sha256:4ebc7a434e3819db6cf4b399fb5b3f536310a30e8486f08b66886840be84b37c
+django==5.2.20 \
+    --hash=sha256:37a2895b4039ad388ffc8fb62603aba497b0c2fe884eb40ead3e8ad7a3ccad57 \
+    --hash=sha256:3b06f7a4843dea6bc14e33daf2044a40dc6df8c2105765ea03a29c64b61be0e0
     # via -r requirements/runtime.in
 sqlparse==0.6.1 \
     --hash=sha256:3be5a72d04c873d690d7c6dedd33d6fae2ef82759881ceec02fc2efd0cba564f \
